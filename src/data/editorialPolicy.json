@@ -1,0 +1,78 @@
+{
+  "title": "Política Editorial",
+  "lastUpdated": "28 de maio de 2026",
+  "intro": "O Santos City (https://www.santoscity.com.br) é um portal de notícias local e independente que pauta sua atuação pela ética, integridade e pelo compromisso com os moradores de Santos, São Paulo. Esta Política Editorial estabelece os princípios que guiam nossa produção de conteúdo, garantindo que a informação entregue à comunidade seja útil, precisa e confiável.",
+  "content": [
+    {
+      "title": "1. Independência e Isenção",
+      "paragraphs": [
+        "O Santos City é uma operação jornalística independente, sob responsabilidade editorial de Tainara Gomes."
+      ],
+      "items": [
+        "Isenção Política: não possuímos vínculos editoriais com partidos políticos, coligações ou candidatos, preservando a liberdade necessária para uma cobertura equilibrada e responsável.",
+        "Autonomia Financeira: nossa linha editorial não é definida por anunciantes ou parceiros comerciais. Todo conteúdo patrocinado deve ser claramente identificado para não confundir o leitor.",
+        "Interesse Público: priorizamos temas que impactam a vida cotidiana de Santos, incluindo serviços públicos, bairros, cultura, política local, economia, agenda comunitária e histórias da cidade."
+      ],
+      "note": ""
+    },
+    {
+      "title": "2. Rigor na Apuração e Originalidade",
+      "paragraphs": [
+        "Valorizamos a reportagem própria, a checagem de fontes e o contexto local como diferenciais centrais para a nossa audiência."
+      ],
+      "items": [
+        "Verificação de Fatos: todo conteúdo passa por processo de checagem proporcional à relevância e sensibilidade da pauta antes da publicação.",
+        "Fontes Locais: priorizamos o contato com fontes oficiais de Santos, moradores, especialistas, documentos públicos e entidades locais para oferecer contexto que portais generalistas não conseguem replicar.",
+        "Combate ao Plágio: rejeitamos scraping, cópia integral, reescrita superficial de materiais de terceiros sem valor agregado ou qualquer prática que comprometa a originalidade editorial.",
+        "Correções: quando erros factuais são identificados, seguimos nossa Política de Correções e Retratações para atualizar o conteúdo com transparência."
+      ],
+      "note": ""
+    },
+    {
+      "title": "4. Uso de Inteligência Artificial (IA)",
+      "paragraphs": [
+        "Utilizamos IA como ferramenta de apoio editorial e técnico, mas nunca como substituta do julgamento humano, da checagem ou da responsabilidade jornalística."
+      ],
+      "items": [
+        "Supervisão Humana: todo conteúdo auxiliado por IA deve ser revisado, editado e validado por uma pessoa responsável antes da publicação.",
+        "Foco no Usuário: não utilizamos automação para gerar conteúdo em massa com objetivo de manipular rankings de busca ou publicar textos sem utilidade real para o leitor.",
+        "Transparência: quando o uso de IA for substancial, poderemos incluir nota editorial ou aviso de transparência, conforme nossa Política de Uso de Inteligência Artificial."
+      ],
+      "note": ""
+    },
+    {
+      "title": "3. Transparência e Autoria (E-E-A-T)",
+      "paragraphs": [
+        "Acreditamos que a confiança é construída por meio da transparência sobre quem produz, revisa e responde pela informação publicada."
+      ],
+      "items": [
+        "Identificação Clara: sempre que aplicável, os conteúdos devem apresentar autoria, crédito da redação ou identificação do responsável editorial.",
+        "Responsabilidade Editorial: como editor-chefe, Tainara Gomes assume a responsabilidade final pelo conteúdo publicado no portal.",
+        "Fontes e Referências: quando uma informação partir de fonte externa, comunicado oficial ou documento público, buscamos indicar a origem de forma clara ao leitor."
+      ],
+      "note": ""
+    },
+    {
+      "title": "5. Ética e Conduta",
+      "paragraphs": [
+        "O Santos City não tolera práticas que firam a dignidade humana, a segurança da comunidade ou as diretrizes de responsabilidade jornalística."
+      ],
+      "items": [
+        "Respeito e Segurança: é proibida a publicação de discurso de ódio, assédio, exposição indevida de dados pessoais, acusações sem base ou conteúdo que promova atividades perigosas ou ilegais.",
+        "Não ao Sensacionalismo: evitamos clickbaits, títulos enganosos, exploração indevida de tragédias ou chamadas que prometam mais do que o conteúdo entrega.",
+        "Temas Sensíveis: assuntos de saúde, segurança pública, finanças, direitos e outras áreas de impacto direto na vida das pessoas exigem cuidado redobrado, fontes confiáveis e linguagem responsável."
+      ],
+      "note": ""
+    },
+    {
+      "title": "6. Contato com a Redação",
+      "paragraphs": [
+        "Estamos abertos ao diálogo com a comunidade de Santos para sugestões de pauta, pedidos de correção e feedbacks editoriais.",
+        "Editor responsável: Tainara Gomes",
+        "E-mail profissional: redacao@santoscity.com.br"
+      ],
+      "items": [],
+      "note": ""
+    }
+  ]
+}

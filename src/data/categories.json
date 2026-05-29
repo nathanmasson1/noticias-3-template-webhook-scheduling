@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Cidade",
+    "slug": "cidade",
+    "description": "Bairros, mobilidade, zeladoria, saúde, educação e cotidiano de Santos"
+  },
+  {
+    "name": "Política",
+    "slug": "politica",
+    "description": "Prefeitura, Câmara, decisões públicas e bastidores locais"
+  },
+  {
+    "name": "Cultura",
+    "slug": "cultura",
+    "description": "Agenda, memória, artistas, festas, praia e vida cultural"
+  },
+  {
+    "name": "Porto e Serviço",
+    "slug": "servicos",
+    "description": "Porto, economia, alertas úteis, horários, atendimento público e comunicados"
+  },
+  {
+    "name": "Esportes",
+    "slug": "esportes",
+    "description": "Santos FC, times, competições, lazer e iniciativas esportivas"
+  },
+  {
+    "name": "Comunidade",
+    "slug": "comunidade",
+    "description": "Histórias, personagens, comércio local e iniciativas dos bairros"
+  }
+]

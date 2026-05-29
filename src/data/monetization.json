@@ -1,0 +1,71 @@
+{
+  "title": "Política de Monetização e Transparência Comercial",
+  "lastUpdated": "28 de maio de 2026",
+  "intro": "O Santos City (https://www.santoscity.com.br) preza pela independência editorial e pela confiança de seus leitores. Para manter nossa operação jornalística gratuita e sustentável, podemos utilizar diferentes formas de monetização. Esta política detalha como lidamos com publicidade, links patrocinados, conteúdo comercial e parcerias de afiliados.",
+  "content": [
+    {
+      "title": "1. Google AdSense e Publicidade Programática",
+      "paragraphs": [
+        "Podemos utilizar o Google AdSense e outras plataformas de publicidade programática para a exibição de anúncios automáticos no portal."
+      ],
+      "items": [
+        "Equilíbrio Editorial: buscamos manter uma experiência de leitura limpa, garantindo que a publicidade não comprometa o acesso ao conteúdo jornalístico.",
+        "Posicionamento: não adotamos formatos publicitários que bloqueiem de forma abusiva o acesso à informação ou prejudiquem a navegação do leitor.",
+        "Segurança: sempre que disponível nas ferramentas de anúncio, bloqueamos categorias sensíveis, ilegais, enganosas ou incompatíveis com os valores editoriais do Santos City."
+      ],
+      "note": ""
+    },
+    {
+      "title": "2. Conteúdo Patrocinado e Publieditoriais",
+      "paragraphs": [
+        "Eventualmente, o Santos City pode publicar matérias, notas, entrevistas ou conteúdos financiados por parceiros comerciais."
+      ],
+      "items": [
+        "Identificação Obrigatória: todo conteúdo pago será identificado com etiquetas como \"Patrocinado\", \"Publicidade\", \"Informe Publicitário\" ou outra sinalização equivalente no topo ou em local visível da matéria.",
+        "Independência: o fato de um conteúdo ser patrocinado não altera nosso compromisso com a veracidade das informações e com a transparência perante o leitor.",
+        "Critério Editorial: não publicamos informações falsas, enganosas ou sem verificação apenas para beneficiar anunciantes, parceiros ou interesses comerciais."
+      ],
+      "note": ""
+    },
+    {
+      "title": "3. Links Patrocinados e Qualificação (SEO)",
+      "paragraphs": [
+        "Seguimos boas práticas técnicas para links externos que possuam natureza comercial, publicitária ou de afiliados."
+      ],
+      "items": [
+        "Atributo Sponsored: sempre que incluirmos um link resultante de relação comercial, pagamento ou patrocínio, poderemos utilizar o atributo técnico rel=\"sponsored\".",
+        "Links de Afiliados: quando indicarmos produtos ou serviços por meio de programas de afiliados, o leitor será informado de que o portal pode receber comissão caso uma compra seja efetuada.",
+        "Preço ao Consumidor: comissões de afiliados não aumentam o preço pago pelo leitor e não devem interferir na independência editorial do conteúdo."
+      ],
+      "note": ""
+    },
+    {
+      "title": "4. Site Reputation Abuse (Abuso de Reputação)",
+      "paragraphs": [
+        "O Santos City não permite o uso de seu domínio para hospedar páginas de terceiros, como cupons, landing pages externas, publieditoriais automatizados ou conteúdos sem supervisão editorial, criados apenas para explorar a autoridade do site em buscadores.",
+        "Qualquer conteúdo comercial publicado no portal deve passar por avaliação editorial, identificação adequada e respeito às políticas de qualidade, transparência e segurança do leitor."
+      ],
+      "items": [],
+      "note": ""
+    },
+    {
+      "title": "5. Base Legal e Ética",
+      "paragraphs": [
+        "Nossa política de monetização respeita o Código de Defesa do Consumidor (Lei nº 8.078/1990), que exige que a publicidade seja facilmente identificada pelo consumidor.",
+        "Também observamos boas práticas recomendadas pelo CONAR (Conselho Nacional de Autorregulamentação Publicitária) sobre identificação de publicidade em ambientes digitais."
+      ],
+      "items": [],
+      "note": ""
+    },
+    {
+      "title": "6. Contato e Dúvidas",
+      "paragraphs": [
+        "Para questões comerciais, parcerias, publicidade ou dúvidas sobre como monetizamos o portal, entre em contato pelos canais oficiais:",
+        "Responsável editorial e comercial: Tainara Gomes",
+        "E-mail: redacao@santoscity.com.br"
+      ],
+      "items": [],
+      "note": ""
+    }
+  ]
+}

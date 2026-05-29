@@ -1,0 +1,124 @@
+{
+  "hero": {
+    "badge": "Santos em tempo real",
+    "title": "A cidade, o porto e a praia em uma só cobertura",
+    "subtitle": "O Santos City acompanha bairros, mobilidade, porto, cultura, esporte, serviços e decisões públicas para explicar o que muda na rotina de quem vive a cidade.",
+    "ctaPrimary": {
+      "text": "Ler notícias",
+      "href": "/blog"
+    },
+    "ctaSecondary": {
+      "text": "Enviar notícia",
+      "href": "/contato"
+    },
+    "image": "/images/santos-city-hero.png",
+    "stats": [
+      {
+        "number": "24h",
+        "label": "radar local"
+      },
+      {
+        "number": "7",
+        "label": "editorias"
+      },
+      {
+        "number": "SP",
+        "label": "Baixada Santista"
+      }
+    ],
+    "featured": [
+      {
+        "tag": "Cidade",
+        "title": "Bairros, trânsito, saúde, educação e zeladoria"
+      },
+      {
+        "tag": "Porto",
+        "title": "Economia, operações, impacto urbano e trabalho"
+      },
+      {
+        "tag": "Cultura",
+        "title": "Agenda, memória, praia, arte e vida santista"
+      }
+    ]
+  },
+  "socialProof": {
+    "stats": [
+      {
+        "number": "Cidade",
+        "suffix": "",
+        "label": "cotidiano",
+        "detail": "bairros, trânsito, saúde, educação, segurança e serviços"
+      },
+      {
+        "number": "Porto",
+        "suffix": "",
+        "label": "economia",
+        "detail": "operações, empregos, logística e impacto urbano"
+      },
+      {
+        "number": "Praia",
+        "suffix": "",
+        "label": "orla",
+        "detail": "turismo, lazer, meio ambiente e qualidade de vida"
+      },
+      {
+        "number": "Santos FC",
+        "suffix": "",
+        "label": "esporte",
+        "detail": "jogos, bastidores, base, torcida e agenda esportiva"
+      }
+    ],
+    "brands": [
+      "Cidade",
+      "Porto",
+      "Orla",
+      "Política",
+      "Cultura",
+      "Esportes",
+      "Comunidade",
+      "Serviço"
+    ]
+  },
+  "postsGrid": {
+    "label": "Últimas de Santos",
+    "title": "O que está movimentando a cidade agora",
+    "subtitle": "Notícias, alertas, reportagens e bastidores para entender Santos sem perder tempo.",
+    "limit": 9,
+    "ctaText": "Ver todas as notícias",
+    "ctaHref": "/blog"
+  },
+  "about": {
+    "label": "Sobre o Santos City",
+    "title": "Jornalismo de rua com",
+    "titleAccent": "olhar santista",
+    "text1": "O Santos City nasceu para acompanhar a cidade de perto: da orla ao Centro, dos morros ao porto, dos bairros aos espaços de decisão.",
+    "text2": "A home funciona como uma capa viva da cidade, com manchetes claras, editorias objetivas e espaço aberto para moradores enviarem pautas, alertas e histórias.",
+    "imagePrimary": "/images/santos-city-daily-life.png",
+    "imageSecondary": "/images/santos-city-culture.png",
+    "ctaPrimary": {
+      "text": "Conheça a redação",
+      "href": "/sobre"
+    },
+    "ctaSecondary": {
+      "text": "Fale conosco",
+      "href": "/contato"
+    },
+    "features": [
+      {
+        "number": "01",
+        "title": "Santos de perto",
+        "description": "Cobrimos decisões e acontecimentos pelo impacto prático na vida dos moradores."
+      },
+      {
+        "number": "02",
+        "title": "Serviço para a rotina",
+        "description": "Explicamos prazos, mudanças, interdições, oportunidades e alertas úteis."
+      },
+      {
+        "number": "03",
+        "title": "Escuta da comunidade",
+        "description": "Recebemos sugestões, denúncias, agendas e boas histórias de todos os bairros."
+      }
+    ]
+  }
+}

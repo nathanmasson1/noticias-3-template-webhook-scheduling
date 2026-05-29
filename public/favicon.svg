@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="favicon-title">
+  <title id="favicon-title">Santos City</title>
+  <rect width="64" height="64" rx="12" fill="#062932"/>
+  <path d="M8 40c7-4 13-4 20 0s13 4 20 0 8-4 8-4v10c-7 4-13 4-20 0s-13-4-20 0-8 4-8 4V40z" fill="#83c5be"/>
+  <path d="M13 18h38v7H13zM13 30h24v6H13z" fill="#ffffff"/>
+  <path d="M43 29h8v18h-8z" fill="#f4a261"/>
+</svg>

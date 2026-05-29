@@ -1,0 +1,34 @@
+{
+    "items": [
+        {
+            "label": "Home",
+            "href": "/",
+            "showCategories": false
+        },
+        {
+            "label": "Cidade",
+            "href": "/blog?cat=cidade",
+            "showCategories": true
+        },
+        {
+            "label": "Porto",
+            "href": "/blog?cat=servicos"
+        },
+        {
+            "label": "Política",
+            "href": "/blog?cat=politica"
+        },
+        {
+            "label": "Cultura",
+            "href": "/blog?cat=cultura"
+        },
+        {
+            "label": "Esportes",
+            "href": "/blog?cat=esportes"
+        },
+        {
+            "label": "Comunidade",
+            "href": "/blog?cat=comunidade"
+        }
+    ]
+}

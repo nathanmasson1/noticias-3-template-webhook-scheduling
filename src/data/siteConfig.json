@@ -1,0 +1,49 @@
+{
+  "name": "Santos City",
+  "description": "Notícias de Santos com apuração local, serviço público, cultura, porto, praia, esportes e cotidiano da cidade.",
+  "url": "https://www.santoscity.com.br/",
+  "author": "Redação Santos City",
+  "language": "pt-BR",
+  "logo": "",
+  "footerLogo": "",
+  "favicon": "/favicon.svg",
+  "logoMark": "SC",
+  "ctaText": "Enviar notícia",
+  "ctaHref": "/contato",
+  "theme": {
+    "primary": "#006d77",
+    "accent": "#f4a261",
+    "font": "newsreader",
+    "dark": "#062932"
+  },
+  "social": {
+    "instagram": "",
+    "twitter": "",
+    "facebook": "",
+    "pinterest": "",
+    "youtube": ""
+  },
+  "contact": {
+    "email": "redacao@santoscity.com.br",
+    "phone": "",
+    "address": "Santos, SP",
+    "name": "Redação"
+  },
+  "legal": {
+    "terms_last_updated": "",
+    "privacy_last_updated": ""
+  },
+  "phone": "",
+  "address": "Santos, SP",
+  "ai": {
+    "openaiKey": ""
+  },
+  "footer": {
+    "copyright": "@2026",
+    "description": ""
+  },
+  "seo": {
+    "title": "Santos City",
+    "description": "Portal de notícias de Santos, com informação clara sobre bairros, porto, praia, cultura, política, economia, esportes e serviços."
+  }
+}

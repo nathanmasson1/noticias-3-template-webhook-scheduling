@@ -1,0 +1,73 @@
+{
+  "title": "Política de Uso de Inteligência Artificial",
+  "lastUpdated": "28 de maio de 2026",
+  "intro": "No Santos City (https://www.santoscity.com.br), acreditamos que a tecnologia deve servir como uma extensão da criatividade, da apuração e da capacidade humana de informar. Esta política detalha como utilizamos ferramentas de Inteligência Artificial (IA) em nossa redação, garantindo que a ética jornalística e a responsabilidade com os moradores de Santos permaneçam sempre em primeiro lugar.",
+  "content": [
+    {
+      "title": "1. IA como Ferramenta de Auxílio, Não como Autora",
+      "paragraphs": [
+        "Seguimos a diretriz de que a Inteligência Artificial é uma assistente técnica e editorial, não uma substituta do jornalista ou do editor responsável."
+      ],
+      "items": [
+        "Supervisão Humana Obrigatória: todo conteúdo que utilize auxílio substancial de IA passa por curadoria, revisão, checagem de fatos e edição final por uma pessoa responsável antes de ser publicado.",
+        "Responsabilidade Editorial: o editora-chefe Tainara Gomes assume a responsabilidade editorial pelas informações publicadas no portal, independentemente das ferramentas utilizadas no processo de produção.",
+        "Crédito Humano: nunca atribuímos autoria jornalística a uma ferramenta de IA. O crédito editorial será sempre de uma pessoa, equipe ou redação responsável."
+      ],
+      "note": ""
+    },
+    {
+      "title": "2. O Que Fazemos com IA",
+      "paragraphs": [
+        "Podemos utilizar tecnologias de automação inteligente, modelos de linguagem e ferramentas de apoio editorial para:"
+      ],
+      "items": [
+        "Otimização Técnica (GEO/SEO): estruturar títulos, descrições, dados e metadados para que as notícias de Santos sejam encontradas com mais clareza pelos leitores.",
+        "Apoio à Redação: auxiliar na organização de pautas, resumo de documentos públicos, revisão gramatical, padronização de estilo e adaptação de formatos.",
+        "Análise de Dados: processar informações públicas, agendas, comunicados e bases abertas para identificar temas de interesse local que possam ser apurados pela redação.",
+        "Reescrita Editorial Supervisionada: apoiar a transformação de comunicados, releases ou informações oficiais em textos autorais, sempre com revisão humana e indicação de fonte quando aplicável."
+      ],
+      "note": ""
+    },
+    {
+      "title": "3. O Que Não Fazemos com IA",
+      "paragraphs": [
+        "Em conformidade com boas práticas editoriais e políticas de qualidade contra spam, o Santos City proíbe:"
+      ],
+      "items": [
+        "Scaled Content Abuse: não utilizamos IA para gerar conteúdo em massa com o objetivo de manipular rankings de busca ou preencher o site com textos sem valor editorial.",
+        "Autoria Falsa: nunca listamos uma Inteligência Artificial como autora de uma matéria nem sugerimos que uma ferramenta tenha feito apuração jornalística própria.",
+        "Desinformação: não utilizamos IA para criar imagens enganosas, deepfakes, falas falsas, documentos simulados ou textos que não correspondam à realidade dos fatos.",
+        "Substituição da Checagem: não publicamos conteúdo sensível apenas com base em resposta de IA, sem validação por fontes confiáveis, documentos oficiais ou apuração humana."
+      ],
+      "note": ""
+    },
+    {
+      "title": "4. Transparência com o Leitor",
+      "paragraphs": [
+        "Sempre que o uso de IA for substancial na criação, estruturação ou edição de uma peça informativa, poderemos incluir uma nota de transparência informando o leitor.",
+        "Nas notícias geradas com apoio de IA a partir de fontes externas, o Santos City pode exibir aviso editorial específico e link para a fonte original, reforçando o compromisso com rastreabilidade e responsabilidade humana."
+      ],
+      "items": [],
+      "note": "A clareza sobre os processos de produção é parte essencial da confiança editorial."
+    },
+    {
+      "title": "5. Compromisso com a Originalidade",
+      "paragraphs": [
+        "Nossa prioridade é produzir jornalismo local útil, verificável e contextualizado.",
+        "A IA pode potencializar a entrega da notícia, mas o valor jornalístico — a escolha da pauta, a checagem, a interpretação local, o julgamento editorial e a responsabilidade pública — permanece sob controle humano."
+      ],
+      "items": [],
+      "note": ""
+    },
+    {
+      "title": "6. Contato e Dúvidas",
+      "paragraphs": [
+        "Para saber mais sobre nossos processos tecnológicos, solicitar esclarecimentos ou sugerir melhorias, entre em contato:",
+        "Editor responsável: Tainara Gomes",
+        "E-mail: redacao@santoscity.com.br"
+      ],
+      "items": [],
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,372 @@
+---
+interface Props {
+  data?: any;
+}
+
+const d = Astro.props.data || {};
+const badge = d.badge || 'Santos em tempo real';
+const title = d.title || 'A cidade, o porto e a praia em uma só cobertura';
+const subtitle = d.subtitle || 'O Santos City acompanha bairros, mobilidade, porto, cultura, esporte, serviços e decisões públicas para explicar o que muda na rotina de quem vive a cidade.';
+const ctaPrimary = d.ctaPrimary || { text: 'Ler notícias', href: '/blog' };
+const ctaSecondary = d.ctaSecondary || { text: 'Enviar notícia', href: '/contato' };
+const heroImage = d.image || '/images/santos-city-hero.png';
+const stats = d.stats || [
+  { number: '24h', label: 'radar local' },
+  { number: '7', label: 'editorias' },
+  { number: 'SP', label: 'Baixada Santista' },
+];
+const featured = d.featured || [
+  { tag: 'Cidade', title: 'Bairros, trânsito, saúde, educação e zeladoria' },
+  { tag: 'Porto', title: 'Economia, operações, impacto urbano e trabalho' },
+  { tag: 'Cultura', title: 'Agenda, memória, praia, arte e vida santista' },
+];
+---
+
+<section class="hero">
+  <div class="container hero-inner">
+    <div class="hero-kicker-row">
+      <span class="hero-badge">{badge}</span>
+      <span class="hero-dateline">Orla, Centro, morros e porto</span>
+    </div>
+
+    <div class="hero-grid">
+      <article class="hero-lead">
+        <div class="hero-image-wrap">
+          <img class="hero-bg-image" src={heroImage} alt="Vista editorial de Santos com orla, cidade e porto" width="1600" height="1000" />
+          <div class="hero-image-label">Santos em foco</div>
+        </div>
+
+        <div class="hero-content">
+          <h1 class="hero-title">{title}</h1>
+          <p class="hero-subtitle">{subtitle}</p>
+
+          <div class="hero-actions">
+            <a href={ctaPrimary.href} class="btn btn-primary btn-lg">
+              {ctaPrimary.text}
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+            <a href={ctaSecondary.href} class="btn btn-outline">
+              {ctaSecondary.text}
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <aside class="hero-brief" aria-label="Destaques editoriais">
+        <p class="hero-brief-label">Radar Santos City</p>
+        {featured.map((item: any) => (
+          <a href="/blog" class="hero-brief-item">
+            <span>{item.tag}</span>
+            <strong>{item.title}</strong>
+          </a>
+        ))}
+      </aside>
+    </div>
+
+    <div class="hero-stats" aria-label="Indicadores do Santos City">
+      {stats.map((stat: any) => (
+        <div class="hero-stat">
+          <span class="hero-stat-number">{stat.number}</span>
+          <span class="hero-stat-label">{stat.label}</span>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .hero {
+    position: relative;
+    min-height: 80vh;
+    padding-top: calc(var(--navbar-height) + var(--space-xl));
+    padding-bottom: var(--space-4xl);
+    overflow: hidden;
+    background:
+      linear-gradient(180deg, #f7fffd 0%, #eef7f5 52%, #fff 100%);
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: var(--navbar-height);
+    height: 5px;
+    background: linear-gradient(90deg, var(--color-primary) 0 38%, var(--color-accent) 38% 62%, var(--color-warm) 62% 82%, var(--color-service) 82% 100%);
+  }
+
+  .hero-inner {
+    position: relative;
+    z-index: 1;
+  }
+
+  .hero-kicker-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-md);
+    padding-bottom: var(--space-lg);
+    border-bottom: 1px solid var(--color-border);
+    margin-bottom: var(--space-xl);
+  }
+
+  .hero-badge,
+  .hero-dateline {
+    font-size: var(--fs-xs);
+    font-weight: var(--fw-extrabold);
+    text-transform: uppercase;
+    letter-spacing: var(--ls-widest);
+  }
+
+  .hero-badge {
+    color: var(--color-primary);
+  }
+
+  .hero-dateline {
+    color: var(--color-text-faint);
+  }
+
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+    align-items: stretch;
+  }
+
+  .hero-lead {
+    display: grid;
+    grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+    gap: var(--space-xl);
+    align-items: center;
+    padding: var(--space-lg);
+    background: #fff;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+    overflow: hidden;
+  }
+
+  .hero-image-wrap {
+    position: relative;
+    aspect-ratio: 5 / 4;
+    width: 100%;
+    min-height: 0;
+    max-height: 500px;
+    overflow: hidden;
+    background: var(--color-bg-cool);
+    border-radius: var(--radius-md);
+  }
+
+  .hero-bg-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: saturate(1.02) contrast(1.04);
+  }
+
+  .hero-image-label {
+    position: absolute;
+    left: var(--space-md);
+    bottom: var(--space-md);
+    padding: 0.45rem 0.7rem;
+    background: var(--color-bg-dark);
+    color: #fff;
+    font-size: var(--fs-xs);
+    font-weight: var(--fw-extrabold);
+    text-transform: uppercase;
+    letter-spacing: var(--ls-wider);
+    border-radius: var(--radius-xs);
+  }
+
+  .hero-title {
+    font-family: var(--font-display);
+    max-width: 13ch;
+    font-size: clamp(2.15rem, 4.1vw, 3.85rem);
+    font-weight: 800;
+    line-height: 1.03;
+    margin-bottom: var(--space-lg);
+    color: var(--color-text);
+    overflow-wrap: break-word;
+    hyphens: auto;
+    animation: fadeInUp 600ms var(--ease-out-expo) 100ms both;
+  }
+
+  .hero-title::first-letter {
+    color: var(--color-primary);
+  }
+
+  .hero-subtitle {
+    max-width: 56ch;
+    font-size: var(--fs-md);
+    color: var(--color-text-secondary);
+    line-height: var(--lh-relaxed);
+    margin-bottom: var(--space-xl);
+    overflow-wrap: break-word;
+    animation: fadeInUp 600ms var(--ease-out-expo) 200ms both;
+  }
+
+  .hero-content {
+    min-width: 0;
+    width: 100%;
+    position: relative;
+    z-index: 2;
+  }
+
+  .hero-actions {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    flex-wrap: wrap;
+    animation: fadeInUp 600ms var(--ease-out-expo) 300ms both;
+  }
+
+  .btn-lg {
+    min-height: 50px;
+    padding: 0.95rem 1.35rem;
+  }
+
+  .hero-brief {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    background: var(--color-bg-dark);
+    color: #fff;
+    border-top: 5px solid var(--color-warm);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+    animation: scaleIn 800ms var(--ease-out-expo) 250ms both;
+  }
+
+  .hero-brief-label {
+    grid-column: 1 / -1;
+    padding: var(--space-lg) var(--space-lg) var(--space-sm);
+    font-size: var(--fs-xs);
+    font-weight: var(--fw-extrabold);
+    color: #c7f6ef;
+    text-transform: uppercase;
+    letter-spacing: var(--ls-widest);
+  }
+
+  .hero-brief-item {
+    display: block;
+    padding: var(--space-lg);
+    color: #fff;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  .hero-brief-item:hover {
+    color: #c7f6ef;
+    background: rgba(255, 255, 255, 0.06);
+  }
+
+  .hero-brief-item span {
+    display: block;
+    margin-bottom: 0.35rem;
+    font-size: var(--fs-xs);
+    font-weight: var(--fw-extrabold);
+    color: var(--color-accent);
+    text-transform: uppercase;
+    letter-spacing: var(--ls-wider);
+  }
+
+  .hero-brief-item strong {
+    display: block;
+    font-family: var(--font-display);
+    font-size: var(--fs-xl);
+    line-height: var(--lh-snug);
+  }
+
+  .hero-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-md);
+    margin-top: var(--space-lg);
+    animation: fadeInUp 600ms var(--ease-out-expo) 400ms both;
+  }
+
+  .hero-stat {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-md);
+    padding: var(--space-md) var(--space-lg);
+    background: #fff;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+  }
+
+  .hero-stat-number {
+    display: block;
+    font-family: var(--font-display);
+    font-size: var(--fs-2xl);
+    font-weight: 800;
+    color: var(--color-primary);
+    line-height: 1;
+  }
+
+  .hero-stat-label {
+    display: block;
+    font-size: var(--fs-xs);
+    color: var(--color-text-muted);
+    letter-spacing: var(--ls-wide);
+    text-transform: uppercase;
+    line-height: var(--lh-snug);
+    text-align: right;
+  }
+
+  @media (max-width: 1120px) {
+    .hero-lead {
+      grid-template-columns: 1fr;
+    }
+
+    .hero-title {
+      max-width: 14ch;
+    }
+
+    .hero-image-wrap {
+      aspect-ratio: 16 / 9;
+      min-height: 320px;
+      max-height: none;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .hero {
+      min-height: auto;
+      padding-top: calc(var(--navbar-height) + var(--space-lg));
+      padding-bottom: var(--space-3xl);
+    }
+
+    .hero-kicker-row {
+      align-items: flex-start;
+      flex-direction: column;
+    }
+
+    .hero-lead {
+      padding: var(--space-md);
+      gap: var(--space-lg);
+    }
+
+    .hero-brief {
+      grid-template-columns: 1fr;
+    }
+
+    .hero-image-wrap {
+      min-height: 220px;
+    }
+
+    .hero-title {
+      max-width: 100%;
+      font-size: clamp(2rem, 10vw, 2.8rem);
+    }
+
+    .hero-stats {
+      grid-template-columns: 1fr;
+    }
+
+    .hero-stat-label {
+      text-align: left;
+    }
+  }
+</style>

@@ -1,0 +1,118 @@
+{
+    "googleAnalytics": {
+        "measurementId": ""
+    },
+    "metaPixel": {
+        "pixelId": ""
+    },
+    "socialShare": {
+        "enabled": true,
+        "sectionTitle": "Compartilhe nas redes sociais",
+        "platforms": [
+            "facebook",
+            "twitter",
+            "whatsapp",
+            "linkedin",
+            "telegram",
+            "pinterest"
+        ],
+        "style": "icon"
+    },
+    "cookieConsent": {
+        "enabled": false,
+        "headline": "Privacidade e Cookies",
+        "description": "Utilizamos cookies para melhorar sua experiencia. Ao clicar em \"Aceitar\", voce concorda com nossa politica de privacidade.",
+        "buttonAccept": "Aceitar",
+        "buttonReject": "Ler politica",
+        "rejectUrl": "/privacidade",
+        "position": "bottom"
+    },
+    "seo": {
+        "enabled": true,
+        "orgName": "Santos City",
+        "orgLogo": "/favicon.svg",
+        "sameAs": [],
+        "articleSchema": true,
+        "breadcrumbSchema": true,
+        "websiteSchema": true
+    },
+    "relatedPosts": {
+        "enabled": true,
+        "count": 3
+    },
+    "adsense": {
+        "publisherId": ""
+    },
+    "redirects": {
+        "enabled": true
+    },
+    "ai": {
+        "provider": "gemini",
+        "apiKey": "",
+        "pexelsApiKey": "",
+        "openaiApiKey": "",
+        "geminiApiKey": ""
+    },
+    "aiNews": {
+        "enabled": true,
+        "feedUrl": "https://www.juicysantos.com.br/?call_custom_simple_rss=1",
+        "portalUrl": "https://www.juicysantos.com.br/",
+        "author": "Tainara Gomes",
+        "category": "cidade",
+        "reporterImages": [
+            "/uploads/reporters/1780014655891-jornalista1.jpg",
+            "/uploads/reporters/1780014655907-jornalista2.jpg",
+            "/uploads/reporters/1780014655919-jornalista3.jpg",
+            "/uploads/reporters/1780014655932-jornalista4.jpg"
+        ],
+        "maxItemsPerRun": 1,
+        "importedSources": [
+            "https://www.juicysantos.com.br/noticias-da-regiao/5-lugares-em-santos-para-tomar-sopas-e-caldos-e-espantar-o-frio"
+        ],
+        "importedGuids": [
+            "[object Object]"
+        ],
+        "lastRunAt": "2026-05-29T00:32:00.701Z"
+    },
+    "searchConsole": {
+        "verificationTag": "",
+        "siteUrl": "",
+        "serviceAccountJson": ""
+    },
+    "affiliates": {
+        "enabled": true,
+        "amazonTag": "",
+        "defaultButtonText": "Ver na Amazon",
+        "buttonColor": "#FF9900",
+        "showPrices": true,
+        "showRatings": true,
+        "showProscons": true,
+        "showBadges": true,
+        "disclaimer": "Este artigo contÃƒÂ©m links de afiliado. Podemos receber uma comissÃƒÂ£o por compras feitas atravÃƒÂ©s deles.",
+        "showDisclaimer": true
+    },
+    "emailList": {
+        "brevoApiKey": "",
+        "brevoListId": "",
+        "popup": {
+            "enabled": false,
+            "headline": "Inscreva-se na nossa Newsletter",
+            "subheadline": "Receba os melhores conteÃƒÂºdos direto no seu e-mail.",
+            "triggerType": "scroll",
+            "triggerValue": 20,
+            "showOnce": false
+        },
+        "sidebar": {
+            "enabled": false,
+            "headline": "Newsletter",
+            "subheadline": "Junte-se a nossos leitores!"
+        },
+        "inline": {
+            "enabled": false,
+            "headline": "Gostando do conteÃƒÂºdo?",
+            "subheadline": "Receba artigos como este direto no seu e-mail.",
+            "position": 3
+        },
+        "sequences": []
+    }
+}

@@ -1,0 +1,107 @@
+{
+  "seo": {
+    "title": "Sobre",
+    "description": "Conheça o Santos City, portal de notícias locais, serviços, cultura, porto, praia e histórias da cidade.",
+    "image": "/images/santos-city-hero.png"
+  },
+  "hero": {
+    "label": "Sobre nós",
+    "title": "Jornalismo local",
+    "titleAccent": "com alma santista",
+    "subtitle": "Acompanhamos Santos com informação útil, escuta da comunidade e compromisso com a checagem."
+  },
+  "story": {
+    "label": "Nossa história",
+    "title": "Uma redação para",
+    "titleAccent": "a cidade em movimento",
+    "paragraphs": [
+      "O Santos City nasce para aproximar a informação pública da rotina de quem mora, trabalha, estuda, empreende e circula por Santos.",
+      "Falamos sobre bairros, porto, poder público, cultura, serviços, esportes e personagens locais com linguagem direta.",
+      "Nosso compromisso é publicar conteúdo útil, checado e aberto às contribuições da comunidade."
+    ],
+    "stats": [
+      {
+        "number": "70+",
+        "label": "bairros e regiões"
+      },
+      {
+        "number": "7",
+        "label": "editorias"
+      },
+      {
+        "number": "24h",
+        "label": "radar local"
+      },
+      {
+        "number": "100%",
+        "label": "Santos"
+      }
+    ]
+  },
+  "values": {
+    "label": "Nossos valores",
+    "title": "O que nos guia",
+    "subtitle": "Cada publicação nasce para informar melhor quem vive Santos.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Proximidade",
+        "text": "O bairro, a rua, a orla e o porto entram no centro da pauta."
+      },
+      {
+        "number": "02",
+        "title": "Serviço público",
+        "text": "Priorizamos informações que ajudam o leitor a se orientar no dia a dia."
+      },
+      {
+        "number": "03",
+        "title": "Checagem",
+        "text": "Apuramos dados, ouvimos fontes e corrigimos quando necessário."
+      },
+      {
+        "number": "04",
+        "title": "Comunidade",
+        "text": "Valorizamos histórias, iniciativas e personagens que fazem Santos acontecer."
+      }
+    ]
+  },
+  "timeline": {
+    "label": "Cobertura",
+    "title": "O que acompanhamos",
+    "items": [
+      {
+        "year": "Cidade",
+        "title": "Rotina dos bairros",
+        "text": "Zeladoria, trânsito, obras, segurança, saúde, educação e demandas locais."
+      },
+      {
+        "year": "Porto",
+        "title": "Economia e logística",
+        "text": "Operações, trabalho, cargas, mobilidade e impactos para a cidade."
+      },
+      {
+        "year": "Cultura",
+        "title": "Agenda e memória",
+        "text": "Eventos, artistas, festas, patrimônio, lazer, praia e economia criativa."
+      },
+      {
+        "year": "Comunidade",
+        "title": "Histórias de gente",
+        "text": "Personagens, comércio local, iniciativas solidárias e boas ideias."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Tem uma história de Santos?",
+    "titleAccent": "Envie para a redação.",
+    "text": "Sua sugestão pode virar nota, reportagem, entrevista ou alerta de serviço.",
+    "ctaPrimary": {
+      "text": "Enviar notícia",
+      "href": "/contato"
+    },
+    "ctaSecondary": {
+      "text": "Ler notícias",
+      "href": "/blog"
+    }
+  }
+}

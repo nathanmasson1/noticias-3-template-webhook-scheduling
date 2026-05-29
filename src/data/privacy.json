@@ -1,0 +1,100 @@
+{
+  "title": "Política de Privacidade",
+  "lastUpdated": "28 de maio de 2026",
+  "intro": "O Santos City (https://www.santoscity.com.br) assume o compromisso de proteger a privacidade e os dados pessoais de seus leitores. Esta política detalha como coletamos, utilizamos e protegemos suas informações, em conformidade com a Lei Geral de Proteção de Dados (LGPD - Lei nº 13.709/2018).",
+  "content": [
+    {
+      "title": "1. Coleta de Dados Pessoais",
+      "paragraphs": [
+        "Coletamos informações para fornecer uma experiência informativa, segura e adequada aos leitores de Santos e região.",
+        "Os dados podem ser coletados das seguintes formas:"
+      ],
+      "items": [
+        "Informações fornecidas por você: ao se cadastrar em newsletter, enviar sugestão de pauta, comentar em matérias ou entrar em contato por e-mail ou formulário, podemos coletar nome, e-mail, telefone e o conteúdo da mensagem enviada.",
+        "Dados de Navegação: coletamos automaticamente dados técnicos, como endereço IP, tipo de navegador, dispositivo utilizado, páginas visitadas e tempo de permanência, por meio de cookies e tecnologias semelhantes."
+      ],
+      "note": ""
+    },
+    {
+      "title": "2. Uso das Informações",
+      "paragraphs": [
+        "Os dados coletados pelo Santos City são utilizados para:"
+      ],
+      "items": [
+        "Enviar notícias relevantes, comunicados editoriais e alertas de utilidade pública de Santos.",
+        "Responder mensagens, sugestões de pauta, pedidos de correção e contatos enviados pela audiência.",
+        "Melhorar o desempenho técnico, a navegação e a usabilidade do portal.",
+        "Garantir a segurança do site e prevenir atividades fraudulentas, abusivas ou incompatíveis com a legislação.",
+        "Exibir publicidade contextual e relevante para o usuário, quando serviços de anúncios estiverem habilitados."
+      ],
+      "note": ""
+    },
+    {
+      "title": "3. Cookies e Tecnologias de Rastreamento",
+      "paragraphs": [
+        "Utilizamos cookies para melhorar a experiência de navegação, personalizar conteúdo, analisar audiência e, quando aplicável, exibir anúncios.",
+        "Você pode gerenciar suas preferências de cookies diretamente nas configurações do seu navegador."
+      ],
+      "items": [
+        "Cookies Essenciais: necessários para o funcionamento básico, segurança e estabilidade do site.",
+        "Cookies de Terceiros: podemos utilizar ferramentas como Google Analytics para entender a audiência e Google AdSense para exibição de anúncios. Esses parceiros podem coletar dados de forma independente, conforme suas próprias políticas."
+      ],
+      "note": ""
+    },
+    {
+      "title": "4. Compartilhamento de Dados",
+      "paragraphs": [
+        "O Santos City não vende nem aluga dados pessoais de seus leitores para terceiros.",
+        "O compartilhamento ocorre apenas em situações específicas:"
+      ],
+      "items": [
+        "Prestadores de Serviço: empresas e ferramentas que auxiliam na operação do site, hospedagem, análise de audiência, envio de e-mails, segurança e manutenção técnica.",
+        "Obrigações Legais: quando exigido por autoridades judiciais ou administrativas, nos termos da legislação vigente."
+      ],
+      "note": ""
+    },
+    {
+      "title": "5. Seus Direitos (LGPD)",
+      "paragraphs": [
+        "Como titular dos dados, você tem o direito de:"
+      ],
+      "items": [
+        "Confirmar a existência de tratamento de seus dados pessoais.",
+        "Acessar, corrigir ou atualizar suas informações.",
+        "Solicitar a exclusão definitiva de seus dados de nossa base de contatos, quando aplicável.",
+        "Revogar o consentimento para recebimento de comunicações a qualquer momento.",
+        "Solicitar informações sobre o compartilhamento de dados com terceiros."
+      ],
+      "note": "Para exercer seus direitos, entre em contato com o responsável editorial e encarregado de privacidade pelo e-mail redacao@santoscity.com.br."
+    },
+    {
+      "title": "6. Segurança da Informação",
+      "paragraphs": [
+        "Implementamos medidas técnicas de segurança, incluindo o uso de protocolo SSL (HTTPS), para proteger as informações transmitidas entre seu navegador e nosso servidor.",
+        "Também adotamos práticas de acesso restrito e revisão periódica das ferramentas utilizadas, buscando reduzir riscos de acesso não autorizado, perda, alteração ou divulgação indevida de dados."
+      ],
+      "items": [],
+      "note": ""
+    },
+    {
+      "title": "7. Alterações nesta Política",
+      "paragraphs": [
+        "Esta política pode ser atualizada periodicamente para refletir mudanças em nossas práticas, ferramentas utilizadas no portal ou exigências legais.",
+        "Recomendamos a consulta regular a esta página para acompanhar eventuais alterações."
+      ],
+      "items": [],
+      "note": ""
+    },
+    {
+      "title": "8. Contato e Transparência",
+      "paragraphs": [
+        "Para dúvidas sobre nossa Política de Privacidade, solicitações relacionadas à LGPD ou pedidos de correção de dados, entre em contato:",
+        "Responsável editorial: Tainara Gomes",
+        "E-mail: redacao@santoscity.com.br",
+        "Endereço editorial: Santos, SP"
+      ],
+      "items": [],
+      "note": ""
+    }
+  ]
+}
